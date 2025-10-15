@@ -1,0 +1,18 @@
+{
+  "id": "obsidian-statblock-import",
+  "title": "Obsidian MD Fantasy Statblock Import",
+  "description": "A module to import statblocks from Obsidian MD. This assumes you are using the fantasy statblock plugin for Obsidian. Compatible with DnD5e.",
+  "authors": [
+    {
+      "name": "Dolphay"
+    }
+  ],
+  "version": "0.0.1",
+  "compatibility": {
+    "minimum": "12",
+    "verified": "13"
+  },
+  "esmodules": [
+    "scripts/obsidian-statblock-import.js"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "obsidian-statblock-import",
+  "version": "0.0.1",
+  "description": "A module to import statblocks from Obsidian MD. This assumes you are using the fantasy statblock plugin. Compatible with DnD5e.",
+  "main": "index.js",
+  "scripts": {
+    "createSymlinks": "node ./tools/create-symlinks.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dolphay1/Obsidian-Statblock-Import.git"
+  },
+  "author": "Dolphay",
+  "license": "GPL-3.0-only",
+  "bugs": {
+    "url": "https://github.com/Dolphay1/Obsidian-Statblock-Import/issues"
+  },
+  "homepage": "https://github.com/Dolphay1/Obsidian-Statblock-Import#readme",
+  "devDependencies": {
+    "eslint": "^9.37.0",
+    "eslint-config-xo": "^0.49.0",
+    "js-yaml": "^4.1.0"
+  }
+}
