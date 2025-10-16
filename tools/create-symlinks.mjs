@@ -16,6 +16,10 @@ if (fs.existsSync("foundry-config.yaml")) {
 
     if (nested) fileRoot = path.join(foundryConfig.installPath, "resources", "app");
     else fileRoot = foundryConfig.installPath;
+
+    if(foundryConfig.dataPath) {
+      if(fs.existsSync(foundryConfig.dataPath)) fs.promises.symlink(foundryConfig.dataPath, path.join("foundryData"))
+    }
   } catch (err) {
     console.error(`Error reading foundry-config.yaml: ${err}`);
   }

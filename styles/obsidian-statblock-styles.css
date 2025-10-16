@@ -1,0 +1,25 @@
+.stat-block-input {
+  margin-bottom: 5px;
+  overflow: auto;
+  border: 1px solid gray;
+  border-radius: 4px;
+  padding: 4px 8px;
+  white-space: pre-wrap;
+  flex: 1;
+  position: relative;
+  min-width: 300px;
+  min-height: 250px;
+  resize: none;
+  font-family: inherit;
+  font-size: inherit;
+  box-sizing: border-box;
+  height: auto;
+}
+
+dialog.enable-flex .dialog-form {
+  flex: 1
+}
+
+dialog.enable-flex .dialog-content {
+  flex: 1
+}

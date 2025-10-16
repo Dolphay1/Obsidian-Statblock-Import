@@ -9,10 +9,13 @@
   ],
   "version": "0.0.1",
   "compatibility": {
-    "minimum": "12",
+    "minimum": "13",
     "verified": "13"
   },
   "esmodules": [
     "scripts/obsidian-statblock-import.js"
+  ],
+  "styles": [
+    "styles/obsidian-statblock-styles.css"
   ]
 }
